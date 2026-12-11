@@ -1,0 +1,13 @@
+body {
+  font-family: "Courier Prime", monospace;
+  color: rgb(145, 141, 141);
+  background-color: black;
+  margin:100px;
+} 
+img {
+  width:1000px;     /* tamanho desejado no computador */
+  max-width: 100%;   /* no celular, impede que passe da largura da tela */
+  height: auto;      /* mantém a proporção sem esticar ou achatar */
+}
+
+
